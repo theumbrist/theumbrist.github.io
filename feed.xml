@@ -6,7 +6,17 @@
   <atom:link href="https://theumbrist.github.io/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Geopolitics without the spin. What governments say, what they actually do, and the gap in between.</description>
   <language>en</language>
-  <lastBuildDate>Tue, 29 Dec 2026 04:42:10 +0300</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 05:18:00 +0300</lastBuildDate>
+  <item>
+    <title>Europe&#x27;s Defense Firms Targeted by Alleged Russian Sabotage, Assassination Plots</title>
+    <link>https://www.youtube.com/shorts/t5jSZfZY5No</link>
+    <guid isPermaLink="false">umbrist-t5jSZfZY5No</guid>
+    <pubDate>Tue, 29 Dec 2026 02:16:53 +0000</pubDate>
+    <dc:creator>The Umbrist</dc:creator>
+    <description>placeholder</description>
+    <media:content url="https://theumbrist.github.io/img/feed_t5jSZfZY5No.jpg" medium="image" type="image/jpeg"/>
+    <enclosure url="https://theumbrist.github.io/img/feed_t5jSZfZY5No.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Trump&#x27;s Cuba Strikes Spark Global Divide: Germany Demands Evidence</title>
     <link>https://www.youtube.com/shorts/1JdnZ5krbss</link>
@@ -396,16 +406,6 @@
     <description>Putin warned Britain of a &quot;great tragedy&quot; at his year end press conference, then ordered a Kaliningrad build up citing a fabricated Macron-Burnham call. Kyiv says over 40,000 Russian troops are forming there.</description>
     <media:content url="https://theumbrist.github.io/img/feed_7QbUc9N375E.jpg" medium="image" type="image/jpeg"/>
     <enclosure url="https://theumbrist.github.io/img/feed_7QbUc9N375E.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Netanyahu&#x27;s Government Faces a Vote. What Keeps Eisenkot In?</title>
-    <link>https://www.youtube.com/shorts/CGchpwbmfF0</link>
-    <guid isPermaLink="false">umbrist-CGchpwbmfF0</guid>
-    <pubDate>Thu, 10 Dec 2026 08:39:43 +0000</pubDate>
-    <dc:creator>The Umbrist</dc:creator>
-    <description>Israel&#x27;s Knesset voted on a minority government led by Gadi Eisenkot, ending Netanyahu&#x27;s time in office. The numbers behind the coalition explain how fragile it is.</description>
-    <media:content url="https://theumbrist.github.io/img/feed_CGchpwbmfF0.jpg" medium="image" type="image/jpeg"/>
-    <enclosure url="https://theumbrist.github.io/img/feed_CGchpwbmfF0.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
