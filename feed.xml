@@ -6,7 +6,17 @@
   <atom:link href="https://theumbrist.github.io/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Geopolitics without the spin. What governments say, what they actually do, and the gap in between.</description>
   <language>en</language>
-  <lastBuildDate>Wed, 30 Dec 2026 14:45:54 +0300</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 14:57:30 +0300</lastBuildDate>
+  <item>
+    <title>Russian Missiles Hit Kyiv Hours Before New Year Ceasefire Begins</title>
+    <link>https://www.youtube.com/shorts/3281etlsLzM</link>
+    <guid isPermaLink="false">umbrist-3281etlsLzM</guid>
+    <pubDate>Wed, 30 Dec 2026 11:56:47 +0000</pubDate>
+    <dc:creator>The Umbrist</dc:creator>
+    <description>AFP journalists confirmed Russian missiles struck Kyiv just hours before a US-negotiated 48-hour New Year ceasefire was due to begin, echoing a similar pattern of attacks before the Christmas truce.</description>
+    <media:content url="https://theumbrist.github.io/img/feed_3281etlsLzM.jpg" medium="image" type="image/jpeg"/>
+    <enclosure url="https://theumbrist.github.io/img/feed_3281etlsLzM.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Europe&#x27;s Defense Firms Targeted by Alleged Russian Sabotage, Assassination Plots</title>
     <link>https://www.youtube.com/shorts/t5jSZfZY5No</link>
@@ -396,16 +406,6 @@
     <description>Jensen Huang admitted to Congress that Nvidia AI chips were diverted to China, then promised to keep ownership of hardware sold abroad. At the same time, the legislative crackdown on chip exports stalled in the House.</description>
     <media:content url="https://theumbrist.github.io/img/feed_yZoJLDEXBeg.jpg" medium="image" type="image/jpeg"/>
     <enclosure url="https://theumbrist.github.io/img/feed_yZoJLDEXBeg.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Putin Warns Britain of &#x27;Great Tragedy&#x27;. Then Came Kaliningrad</title>
-    <link>https://www.youtube.com/shorts/7QbUc9N375E</link>
-    <guid isPermaLink="false">umbrist-7QbUc9N375E</guid>
-    <pubDate>Thu, 10 Dec 2026 18:40:49 +0000</pubDate>
-    <dc:creator>The Umbrist</dc:creator>
-    <description>Putin warned Britain of a &quot;great tragedy&quot; at his year end press conference, then ordered a Kaliningrad build up citing a fabricated Macron-Burnham call. Kyiv says over 40,000 Russian troops are forming there.</description>
-    <media:content url="https://theumbrist.github.io/img/feed_7QbUc9N375E.jpg" medium="image" type="image/jpeg"/>
-    <enclosure url="https://theumbrist.github.io/img/feed_7QbUc9N375E.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
