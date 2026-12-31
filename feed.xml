@@ -6,7 +6,17 @@
   <atom:link href="https://theumbrist.github.io/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Geopolitics without the spin. What governments say, what they actually do, and the gap in between.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 21:49:19 +0300</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 22:45:19 +0300</lastBuildDate>
+  <item>
+    <title>2026&#x27;s Final Day: 6 Big Stories, From Lebanon&#x27;s UN Exit to a POW Swap</title>
+    <link>https://www.youtube.com/shorts/gW-3l5wDDTM</link>
+    <guid isPermaLink="false">umbrist-gW-3l5wDDTM</guid>
+    <pubDate>Thu, 31 Dec 2026 19:44:20 +0000</pubDate>
+    <dc:creator>The Umbrist</dc:creator>
+    <description>A year-end wrap-up covering six major 2026 stories: a U.S. ban on betting over war and death, fresh scrutiny of the Epstein investigation, the UN&#x27;s Lebanon withdrawal after 48 years, Snapchat&#x27;s $350M settlement, a new copper tariff, and a 700-person Russia-Ukraine prisoner swap.</description>
+    <media:content url="https://theumbrist.github.io/img/feed_gW-3l5wDDTM.jpg" medium="image" type="image/jpeg"/>
+    <enclosure url="https://theumbrist.github.io/img/feed_gW-3l5wDDTM.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Trump&#x27;s Cuba Strike Justification Questioned After No Missiles Found</title>
     <link>https://www.youtube.com/shorts/R-8Ao6mdUzc</link>
@@ -396,16 +406,6 @@
     <description>Iran&#x27;s fuel and power crisis deepens under a US naval blockade, with reported oil revenue down to about $200 million a month. Tehran rejected a reported $300 million American medicine offer.</description>
     <media:content url="https://theumbrist.github.io/img/feed_JctPZ2MM09w.jpg" medium="image" type="image/jpeg"/>
     <enclosure url="https://theumbrist.github.io/img/feed_JctPZ2MM09w.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Car Bomb Kills Kyiv General, Hours Before Putin&#x27;s Truce Offer</title>
-    <link>https://www.youtube.com/shorts/xD54yKpeAug</link>
-    <guid isPermaLink="false">umbrist-xD54yKpeAug</guid>
-    <pubDate>Sat, 12 Dec 2026 04:01:47 +0000</pubDate>
-    <dc:creator>The Umbrist</dc:creator>
-    <description>A car bomb killed a Ukrainian brigadier general in Kyiv and bus strikes killed about 25, hours before Trump said Putin agreed to holiday ceasefires and a 3,404-person prisoner swap. The numbers behind Russia&#x27;s oil and manpower losses explain the timing.</description>
-    <media:content url="https://theumbrist.github.io/img/feed_xD54yKpeAug.jpg" medium="image" type="image/jpeg"/>
-    <enclosure url="https://theumbrist.github.io/img/feed_xD54yKpeAug.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
