@@ -6,7 +6,17 @@
   <atom:link href="https://theumbrist.github.io/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Geopolitics without the spin. What governments say, what they actually do, and the gap in between.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 31 Dec 2026 16:48:46 +0300</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 17:09:33 +0300</lastBuildDate>
+  <item>
+    <title>Trump&#x27;s Cuba Strike Justification Questioned After No Missiles Found</title>
+    <link>https://www.youtube.com/shorts/R-8Ao6mdUzc</link>
+    <guid isPermaLink="false">umbrist-R-8Ao6mdUzc</guid>
+    <pubDate>Thu, 31 Dec 2026 14:08:41 +0000</pubDate>
+    <dc:creator>The Umbrist</dc:creator>
+    <description>After President Trump justified a U.S. strike on Cuba by citing a weapons program, people familiar with intelligence assessments and independent experts are questioning the evidence behind that claim, noting no missile facilities were shown.</description>
+    <media:content url="https://theumbrist.github.io/img/feed_R-8Ao6mdUzc.jpg" medium="image" type="image/jpeg"/>
+    <enclosure url="https://theumbrist.github.io/img/feed_R-8Ao6mdUzc.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Russian Missiles Hit Kyiv Hours Before New Year Ceasefire Begins</title>
     <link>https://www.youtube.com/shorts/3281etlsLzM</link>
@@ -396,16 +406,6 @@
     <description>A car bomb killed a Ukrainian brigadier general in Kyiv and bus strikes killed about 25, hours before Trump said Putin agreed to holiday ceasefires and a 3,404-person prisoner swap. The numbers behind Russia&#x27;s oil and manpower losses explain the timing.</description>
     <media:content url="https://theumbrist.github.io/img/feed_xD54yKpeAug.jpg" medium="image" type="image/jpeg"/>
     <enclosure url="https://theumbrist.github.io/img/feed_xD54yKpeAug.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Nvidia Chips Reached China. Congress Does Not Hold Back</title>
-    <link>https://www.youtube.com/shorts/yZoJLDEXBeg</link>
-    <guid isPermaLink="false">umbrist-yZoJLDEXBeg</guid>
-    <pubDate>Fri, 11 Dec 2026 08:40:16 +0000</pubDate>
-    <dc:creator>The Umbrist</dc:creator>
-    <description>Jensen Huang admitted to Congress that Nvidia AI chips were diverted to China, then promised to keep ownership of hardware sold abroad. At the same time, the legislative crackdown on chip exports stalled in the House.</description>
-    <media:content url="https://theumbrist.github.io/img/feed_yZoJLDEXBeg.jpg" medium="image" type="image/jpeg"/>
-    <enclosure url="https://theumbrist.github.io/img/feed_yZoJLDEXBeg.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
